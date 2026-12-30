@@ -1,0 +1,26 @@
+# Road Damage Detection project
+# Python 3.10 or newer
+
+# Model training and inference
+ultralytics>=8.3,<9.0
+
+# Data handling and analysis
+numpy>=1.26,<3.0
+pandas>=2.1,<4.0
+
+# Visualisation and image handling
+matplotlib>=3.8,<4.0
+Pillow>=10,<13.0
+
+# Dataset configuration and progress bars
+PyYAML>=6.0,<7.0
+tqdm>=4.66,<5.0
+
+# Jupyter kernel for VS Code notebooks
+ipykernel>=6.29,<8.0
+
+# Note: PyTorch and torchvision are platform-specific. Ultralytics installs
+# compatible dependencies when needed. Kaggle GPU notebooks already provide
+# a CUDA-enabled PyTorch build; avoid replacing it with a generic CPU build.
+# For local GPU acceleration, install the PyTorch build recommended for the
+# target OS, hardware and Python version before installing this file.
